@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.csv
+.ipynb_checkpoints/
+.cache/
+*.pyc

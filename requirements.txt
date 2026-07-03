@@ -1,0 +1,8 @@
+requests
+pandas
+spacy
+sentence-transformers
+scikit-learn
+numpy
+streamlit
+anthropic
